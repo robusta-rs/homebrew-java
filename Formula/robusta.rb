@@ -4,28 +4,28 @@
 class Robusta < Formula
   desc "Fast, Rust-native Java formatter and linter"
   homepage "https://robusta.rs"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.3.0/robusta-aarch64-apple-darwin"
-      sha256 "38d9b70b1284383a82c551f4a5567c439e5646dad090fb81cc5dbcf7ea08b42a"
+      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.4.0/robusta-aarch64-apple-darwin"
+      sha256 "3385792e0cbf289f2dafff1afc03f6da619189b10938d8e551e4508aae30cebc"
     end
     on_intel do
-      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.3.0/robusta-x86_64-apple-darwin"
-      sha256 "3a44323a06f305b422a5f684bc37fe0d2f2d22685f62cd0e5d28bf5c028155f9"
+      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.4.0/robusta-x86_64-apple-darwin"
+      sha256 "32c0231da0552196329be36698488ee24bdcff2bd34f498a3877ad1e4bc56df9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.3.0/robusta-aarch64-unknown-linux-musl"
-      sha256 "7254b4870fd7db9fbeb7c79b0b90aff89f78d572bedaed6e441a209a4ea59940"
+      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.4.0/robusta-aarch64-unknown-linux-musl"
+      sha256 "84517751df4937018aa8c603f7c2c9dee0cea1c48fc97bcad393c00243a97c8d"
     end
     on_intel do
-      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.3.0/robusta-x86_64-unknown-linux-musl"
-      sha256 "0b43f5b193995d1fc29493340a78fbd9362bb98be0bbd5c9996c4a3fa75aefb7"
+      url "https://github.com/robusta-rs/robusta/releases/download/robusta_v0.4.0/robusta-x86_64-unknown-linux-musl"
+      sha256 "35898e3914836f025258c2f57e342b0613b9e5536f1e0107772968c93fb27664"
     end
   end
 
